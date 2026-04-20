@@ -1,0 +1,655 @@
+{
+  "generatedAt": "2026-04-20T14:40:10.475Z",
+  "sourceSheet": "Sheet1",
+  "sourceFile": "NigeriaWater.xlsx",
+  "territories": [
+    {
+      "id": "1",
+      "sn": 1,
+      "territory": "Delta",
+      "territoryLabel": "Delta",
+      "developerNotes": "! Single state",
+      "areas": "Delta state",
+      "population": 6194378,
+      "households": 200,
+      "kpi": 70,
+      "waterSources": "Dam,river",
+      "status": "warning",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "transformer overload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Fuse spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme wet weather"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Custom1",
+          "value": "data1"
+        },
+        {
+          "key": "Custom2",
+          "value": "data2"
+        },
+        {
+          "key": "Custom3",
+          "value": "ABC"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Clever"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "sn": 2,
+      "territory": "Ekiti state",
+      "territoryLabel": "Ekiti state",
+      "developerNotes": "! Single state",
+      "areas": "Ekiti state",
+      "population": 3848136,
+      "households": 330,
+      "kpi": 90,
+      "waterSources": "Dam,river",
+      "status": "stable",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "transformer overload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Fuse spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme wet weather"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Custom1",
+          "value": "data1"
+        },
+        {
+          "key": "Custom2",
+          "value": "data2"
+        },
+        {
+          "key": "Custom3",
+          "value": "ABC"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Clever"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "sn": 3,
+      "territory": "Gombe",
+      "territoryLabel": "Gombe",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Gombe state",
+      "population": 3976100,
+      "households": 500,
+      "kpi": 100,
+      "waterSources": "Dam,river",
+      "status": "stable",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "transformer overload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Fuse spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme wet weather"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Custom1",
+          "value": "data1"
+        },
+        {
+          "key": "Custom2",
+          "value": "data2"
+        },
+        {
+          "key": "Custom3",
+          "value": "ABC"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Clever"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "sn": 4,
+      "territory": "Imo",
+      "territoryLabel": "Imo",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Imo state",
+      "population": 5804000,
+      "households": 1000,
+      "kpi": 40,
+      "waterSources": "Dam,Borehole",
+      "status": "critical",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Wateroverload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Temprature spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme Turbidity"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Custom1",
+          "value": "data1"
+        },
+        {
+          "key": "Custom2",
+          "value": "data2"
+        },
+        {
+          "key": "Custom3",
+          "value": "ABC"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Clever"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "sn": 5,
+      "territory": "Kaduna",
+      "territoryLabel": "Kaduna",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Kaduna state",
+      "population": 4392360,
+      "households": 660,
+      "kpi": 97,
+      "waterSources": "Borehole,river",
+      "status": "stable",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Wateroverload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Temprature spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme Turbidity"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Custom1",
+          "value": "data1"
+        },
+        {
+          "key": "Custom2",
+          "value": "data2"
+        },
+        {
+          "key": "Custom3",
+          "value": "ABC"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Clever"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "sn": 6,
+      "territory": "Katsina",
+      "territoryLabel": "Katsina",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Kano state",
+      "population": 4292360,
+      "households": 520,
+      "kpi": 99,
+      "waterSources": "Pipeborne,river",
+      "status": "stable",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "7C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Wateroverload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Temprature spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme Turbidity"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Board Independence",
+          "value": "Yes"
+        },
+        {
+          "key": "ESIA",
+          "value": "Yes"
+        },
+        {
+          "key": "Team size",
+          "value": "10"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Bello"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "sn": 7,
+      "territory": "Katsina",
+      "territoryLabel": "Katsina",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Katsina state",
+      "population": 9292360,
+      "households": 290,
+      "kpi": 98,
+      "waterSources": "Dam,river",
+      "status": "stable",
+      "wqPh": "7",
+      "wqDo": "5mg/L",
+      "wqTemperature": "4C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Wateroverload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Temprature spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme Turbidity"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Board Independence",
+          "value": "Yes"
+        },
+        {
+          "key": "ESIA",
+          "value": "Yes"
+        },
+        {
+          "key": "Team size",
+          "value": "10"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Bello"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "sn": 8,
+      "territory": "Plateau",
+      "territoryLabel": "Plateau",
+      "developerNotes": "this contains 1 single state",
+      "areas": "Plateau state",
+      "population": 5492360,
+      "households": 55,
+      "kpi": 96,
+      "waterSources": "Dam,river",
+      "status": "stable",
+      "wqPh": "6.5",
+      "wqDo": "5mg/L",
+      "wqTemperature": "5.5C",
+      "impactCarbon": "1,000 metric tons",
+      "impactWaterLeakage": 30,
+      "waterProducedDay1": 5,
+      "waterProducedDay2": 10,
+      "waterProducedDay3": 20,
+      "waterProducedDay4": 30,
+      "waterProducedDay5": 40,
+      "waterProducedDay6": 50,
+      "waterProducedDay7": 80,
+      "issues": [
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Wateroverload"
+        },
+        {
+          "datetime": "Jan10, 10:25AM",
+          "description": "leakage detected"
+        },
+        {
+          "datetime": "Jan10, 11:20AM",
+          "description": "Temprature spark"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "Sabotage suspected"
+        },
+        {
+          "datetime": "Jan30, 10:20AM",
+          "description": "Extreme Turbidity"
+        },
+        {
+          "datetime": "Jan10, 10:20AM",
+          "description": "Grid cut off"
+        },
+        {
+          "datetime": "Jan12, 10:20AM",
+          "description": "unexpected  power surge"
+        }
+      ],
+      "customData": [
+        {
+          "key": "Board Independence",
+          "value": "Yes"
+        },
+        {
+          "key": "ESIA",
+          "value": "Yes"
+        },
+        {
+          "key": "Team size",
+          "value": "10"
+        },
+        {
+          "key": "Manager",
+          "value": "Mr.James Bello"
+        },
+        {
+          "key": "Service contact",
+          "value": "0786012345678"
+        },
+        {
+          "key": "Last inspected",
+          "value": "Jan12, 2026 10PM"
+        }
+      ]
+    }
+  ]
+}
